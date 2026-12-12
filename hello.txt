@@ -1,0 +1,3 @@
+Hello this a text file in git
+Git is a distrubuted version control system that helps to track the changes in the code and keep the differetnt versions of code
+GitHub is  a online cloud platfrom that host git repositories. By using github we can colloborate with diffrent users , submit new features using branches, fork other repositories and make changes, create pull requests

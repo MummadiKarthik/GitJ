@@ -1,3 +1,11 @@
-Hello this a text file in git
-Git is a distrubuted version control system that helps to track the changes in the code and keep the differetnt versions of code
-GitHub is  a online cloud platfrom that host git repositories. By using github we can colloborate with diffrent users , submit new features using branches, fork other repositories and make changes, create pull requests
+Hello, this is a text file in Git.
+
+Git is a distributed version control system that
+helps to track changes in code and keep different versions of it.
+
+GitHub is an online cloud platform that
+hosts Git repositories. By using GitHub, we
+can collaborate with different users,
+submit new features using branches,
+fork other repositories and make changes,
+create pull requests, and much more.

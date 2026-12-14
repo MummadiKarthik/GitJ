@@ -9,3 +9,5 @@ can collaborate with different users,
 submit new features using branches,
 fork other repositories and make changes,
 create pull requests, and much more.
+
+git tags acts as pointer to specific commits

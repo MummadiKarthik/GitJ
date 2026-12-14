@@ -8,7 +8,11 @@
 void kar(){
     System.out.println("hello");
 }
-    
+    static int id;
+ static   {
+      id=46;
+   System.out.println(id);
+    }
 }
 public class Main extends InnerMain {
      void bar(){
